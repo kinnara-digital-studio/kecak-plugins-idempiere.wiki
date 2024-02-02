@@ -1,5 +1,4 @@
-Welcome to the kecak-plugins-idempiere wiki!
-# kecak-plugins-idempiere
+# Welcome to the kecak-plugins-idempiere wiki!
 
 ## Plugin Type
 - DataList Binder
